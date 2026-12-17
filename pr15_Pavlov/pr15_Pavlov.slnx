@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pr15_Pavlov/pr15_Pavlov.vcxproj" Id="545be0e6-bd63-413a-8f92-13c45c1f0f56" />
+</Solution>
